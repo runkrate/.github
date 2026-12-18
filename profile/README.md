@@ -87,7 +87,8 @@ Application catalogs and related packages are maintained under **[krate-apps](ht
 
 | Repository                                               | Description                                                      |
 | -------------------------------------------------------- | ---------------------------------------------------------------- |
-| [`core`](https://github.com/krate-apps/core)             | Official applications supported and maintained by the KRATE team |
+| [`bundle`](https://github.com/krate-apps/bundle)         | Published apps mirror (Core + community) shipped with KRATE      |
+| [`sources`](https://github.com/krate-apps/sources)       | Where Core apps are written and reviewed before publish          |
 | [`community`](https://github.com/krate-apps/community)   | Applications contributed and maintained by the community         |
 | [`extensions`](https://github.com/krate-apps/extensions) | Optional third-party plugins and themes (e.g. ruTorrent)         |
 | [`snapshots`](https://github.com/krate-apps/snapshots)   | Signed binary catalog and mirrored `.deb` packages               |
